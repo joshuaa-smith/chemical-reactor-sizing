@@ -1,5 +1,5 @@
 
-[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=USERNAME/chemical-reactor-sizing)
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=joshuaa-smith/chemical-reactor-sizing)
 
 # Chemical Reactor Sizing and Sensitivity Analysis
 
@@ -81,6 +81,65 @@ MATLAB vectors and element-wise mathematical operations are used to calculate re
 Comparative plots are generated to visualize the relationship between each independent parameter and the required reactor volume. Consistent colors, legends, axis labels, and subtitles are used to distinguish reactor types and identify constant operating conditions. 
 
 ## Instructions for Use
+
+### Software Requirements
+
+- MATLAB or MATLAB Online
+- No additional MATLAB toolboxes are required.
+- A MathWorks account and appropriate MATLAB access may be required for MATLAB Online.
+
+### Option 1: Run Using MATLAB Online
+
+1. Click the **Open in MATLAB Online** badge below.
+2. Sign in to your MathWorks account if prompted.
+3. Open `reactor_sizing.m`.
+4. Select **Run** to execute the program.
+5. Enter the requested operating parameters.
+6. Select individual reactor calculations (Y) or sensitivity analysis (N).
+
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=USERNAME/chemical-reactor-sizing)
+
+### Option 2: Run Using MATLAB Desktop
+
+1. Download `reactor_sizing.m` from this repository.
+2. Open the file in MATLAB.
+3. Select **Run** in the MATLAB Editor.
+4. Enter the requested operating parameters.
+5. Select the desired operating mode.
+
+### Required Inputs
+
+| Parameter | Units | Valid Range |
+| --- | --- | --- |
+| Volumetric flow rate | Volume/time | Greater than 0 |
+| Inlet reactant concentration | mol/volume | Greater than 0 |
+| Reaction rate constant | 1/time | Greater than 0 |
+| Desired conversion | % | Greater than 0 and less than 100 |
+
+All numerical inputs must be real and finite. Consistent volume and time units must be maintained throughout the calculations.
+
+### Operating Modes
+
+#### Individual Reactor Calculations (Y)
+
+Calculates and displays:
+
+- Inlet and outlet reactant concentrations
+- Inlet molar flow rate
+- Total reactant consumption rate
+- CSTR volumetric reaction rate
+- Required CSTR and PFR volumes
+- CSTR and PFR residence times
+
+#### Sensitivity Analysis (N)
+
+Generates three comparative plots:
+
+- Reactor volume vs. conversion
+- Reactor volume vs. volumetric flow rate
+- Reactor volume vs. reaction rate constant
+
+Each sensitivity analysis varies one independent parameter while holding the remaining operating parameters constant.
 
 ## Results and Sensitivity Analysis
 
