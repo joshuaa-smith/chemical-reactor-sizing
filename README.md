@@ -39,13 +39,13 @@ This was designed so that I could achieve a greater knowledge of both MATLAB and
 ### Continuous Stirred-Tank Reactor (CSTR)
 
 $$
-V_{\mathrm{CSTR}} = \frac{QX_A}{k(1-X_A)}
+V_{\mathrm{CSTR}} = \frac{\dot{V}X_A}{k(1-X_A)}
 $$
 
 ### Plug-Flow Reactor (PFR)
 
 $$
-V_{\mathrm{PFR}} = -\frac{Q}{k}\ln(1-X_A)
+V_{\mathrm{PFR}} = -\frac{\dot{V}}{k}\ln(1-X_A)
 $$
 
 ## Computational Methodology
