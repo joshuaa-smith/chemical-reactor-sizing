@@ -253,25 +253,19 @@ Consequently, the calculated reactor volumes represent theoretical requirements 
 
 ### Chemical Reaction Engineering
 
-1. University of Michigan. *Reactor Design: Mole Balances, Rate Laws, Stoichiometry, and Combined Design Equation.*
-   [Lecture Materials](https://public.websites.umich.edu/~elements/5e/powerpoints/2013lectures/Lec7_PDF.pdf)
-
-2. Cornell University. *Reactors.* Chemical Process Design.
+1. Cornell University. *Reactors.* Chemical Process Design.
    [Online Resource](https://design.cbe.cornell.edu/index.php?title=Reactors)
 
-3. LearnChemE. *Minimized Volume for Reactors in Series.* University of Colorado Boulder.
-   [Online Resource](https://learncheme.com/simulations/kinetics-reactor-design/minimized-volume-for-reactors-in-series/)
-
-4. Brigham Young University. CBE 170 course materials and lecture notes. Fall 2026.
+2. Brigham Young University. CBE 170 course materials and lecture notes. Fall 2026.
 
 ### Computational Methods and MATLAB
 
-5. MathWorks. *Array vs. Matrix Operations.*
+3. MathWorks. *Array vs. Matrix Operations.*
    [MATLAB Documentation](https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html)
 
-6. MathWorks. *log1p — Compute Natural Logarithm of 1+X Accurately for Small X.*
+4. MathWorks. *log1p — Compute Natural Logarithm of 1+X Accurately for Small X.*
    [MATLAB Documentation](https://www.mathworks.com/help/matlab/ref/double.log1p.html)
 
-7. MathWorks. *MATLAB Documentation.*
+5. MathWorks. *MATLAB Documentation.*
    [Online Documentation](https://www.mathworks.com/help/matlab/)
 
