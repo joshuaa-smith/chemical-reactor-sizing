@@ -1,3 +1,6 @@
+
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=USERNAME/chemical-reactor-sizing)
+
 # Chemical Reactor Sizing and Sensitivity Analysis
 
 **Author:** Joshua Smith  
@@ -49,6 +52,33 @@ V_{\mathrm{PFR}} = -\frac{\dot{V}}{k}\ln(1-X_A)
 $$
 
 ## Computational Methodology
+
+The reactor sizing calculator was created in MATLAB using reactor design equations, conditional logic, and vectorized equations.
+
+### Input Collection and Validation
+
+The program asks for four user-defined parameters, which are volumetric flow rate, inlet reactant concentration, first-order reaction rate constant, and desired percentage conversion. Inputs are then validated to make sure they are real, finite, and physically meaningful. Conversion percentages are converted into fractional values before calculating required reactor volume. All parameters can be entered in any consistent formatted units.
+
+### Individual Reactor Calculations
+
+The program utilizes engineering equations to calculate the required volumes and residence times of ideal CSTRs and PFRs. Additionally the calculator also calculates inlet molar flow rate, outlet reactant concentration, total reactant consumption rate, and the CSTR volumetric reaction rate. The results are displayed using formatted numerical outputs.
+
+### Sensitivity Analysis
+
+A one-at-a-time sensitivity analysis is performed to investigate the effects of these three independent variables:
++ Fractional conversion
++ Volumetric flow rate
++ Reaction rate constant
+Conversion is varied from 0% to 95% in increments of 0.5 percentage points. Volumetric flow rate and reaction rate constant are independently varied from 10% to 200% of their respective baseline values using 100 evenly spaced data points.
+During each analysis, the remaining operating parameters are held constant.
+
+### Vectorized Calculations
+
+MATLAB vectors and element-wise mathematical operations are used to calculate required reactor volumes across the ranges of the parameters. The log1p() function is used in PFR calculations to improve numerical accuracy at low fractional conversions.
+
+### Data Visualization
+
+Comparative plots are generated to visualize the relationship between each independent parameter and the required reactor volume. Consistent colors, legends, axis labels, and subtitles are used to distinguish reactor types and identify constant operating conditions. 
 
 ## Instructions for Use
 
